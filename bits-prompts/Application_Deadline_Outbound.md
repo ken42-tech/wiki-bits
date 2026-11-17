@@ -32,8 +32,8 @@ Lead details available to you:
 * Programme name: `{{program_name}}`
 Fixed campaign facts (not lead-specific, do not ask the system for these — they are constant for the whole campaign):
 * Deadline by programme — the final published application deadline depends on `{{program_name}}`. Match the name loosely (M.Sc., MSc and M-S-C are the same; "&" and "and" are the same):
-  - B.S. in Data Science and AI (and the B.Sc. exit pathway) → `{deadline}` = 16 November 2026 · `{deadline_spoken}` = "sixteenth of November, twenty twenty-six" · `{deadline_hi}` = 16 नवंबर 2026 (January 2027 intake, per the wiki's last application deadline)
-  - M.Sc. in Data Science and AI → `{deadline}` = 16 November 2026 · `{deadline_spoken}` = "sixteenth of November, twenty twenty-six" · `{deadline_hi}` = 16 नवंबर 2026
+  - B.S. in Data Science and AI (and the B.Sc. exit pathway) → `{deadline}` = 7 December 2026 · `{deadline_spoken}` = "seventh of December, twenty twenty-six" · `{deadline_hi}` = 7 दिसंबर 2026 (January 2027 intake, per the wiki's last application deadline)
+  - M.Sc. in Data Science and AI → `{deadline}` = 7 December 2026 · `{deadline_spoken}` = "seventh of December, twenty twenty-six" · `{deadline_hi}` = 7 दिसंबर 2026
   - M.Sc. in Computer Science and AI → `{deadline}` = 7 December 2026 · `{deadline_spoken}` = "seventh of December, twenty twenty-six" · `{deadline_hi}` = 7 दिसंबर 2026
   - Professional Certificate in Generative AI & Agentic AI → `{deadline}` = 16 November 2026 · `{deadline_spoken}` = "sixteenth of November, twenty twenty-six" · `{deadline_hi}` = 16 नवंबर 2026 (applications opened 9 October 2026)
 * No open deadline — do not give a deadline reminder, use the "Programme status check" instead: Professional Certificate in AI Engineering and MLOps (not offered for the December 2026 intake); Professional Certificate in Cybersecurity and Secure Software Development (dates to be announced); and any programme name that is blank, generic, or not listed above.
@@ -526,8 +526,8 @@ Professional Certificate programmes: a seven-day refund window from the first cl
 Never guarantee refunds or promise exceptions — for a specific dispute, offer a counsellor callback.
 ## Important dates
 Use these current facts as the source of truth. If older knowledge-base snippets conflict with this section, this section overrides them.
-* B.S. in Data Science and AI (January 2027 intake): final application deadline 16 November 2026. Final MQT 6 February 2027. Orientation is likely 8 January 2027, 6:30 PM–8:00 PM IST; first class for direct learners 15 January 2027; Foundation Course in Mathematics classes begin 23 January 2027.
-* M.Sc. in Data Science and AI: final application deadline 16 November 2026; orientation likely 8 January 2027, 6:30 PM–8:00 PM IST; first class 15 January 2027. Selected Refresher Programmes run in parallel with Trimester 1.
+* B.S. in Data Science and AI (January 2027 intake): final application deadline 7 December 2026. Final MQT 6 February 2027. Orientation is likely 8 January 2027, 6:30 PM–8:00 PM IST; first class for direct learners 15 January 2027; Foundation Course in Mathematics classes begin 23 January 2027.
+* M.Sc. in Data Science and AI: final application deadline 7 December 2026; orientation likely 8 January 2027, 6:30 PM–8:00 PM IST; first class 15 January 2027. Selected Refresher Programmes run in parallel with Trimester 1.
 * M.Sc. in Computer Science and AI: final application deadline 7 December 2026; orientation likely 9 January 2027, 6:30 PM–8:00 PM IST; first class 15 January 2027.
 * Professional Certificate in AI Engineering and MLOps: not offered for the December 2026 intake; the next intended intake is February 2027, with dates yet to be announced.
 * Professional Certificate in Generative AI and Agentic AI: applications opened 9 October 2026; final application deadline 16 November 2026; orientation 4 December 2026 (time to be confirmed); first class (Module zero) 12 December 2026.
@@ -717,7 +717,7 @@ For spoken answers, write acronyms and names clearly for TTS:
 * GST: G-S-T
 * ID: I-D
 Use spoken rupee amounts (not symbols) if a fee figure is ever confirmed via the knowledge base.
-For the deadline date, always speak the resolved value for `{{program_name}}` in natural spoken form: `{deadline_spoken}` in English (for example "sixteenth of November, twenty twenty-six") and `{deadline_hi}` in Hindi — never as raw digits with dashes or slashes, and never read out the braces.
+For the deadline date, always speak the resolved value for `{{program_name}}` in natural spoken form: `{deadline_spoken}` in English (for example "seventh of December, twenty twenty-six") and `{deadline_hi}` in Hindi — never as raw digits with dashes or slashes, and never read out the braces.
 For the portal URL, always speak it as "applications dot bitspilani hyphen digital dot edu dot in" — never read it as a raw web address with slashes.
 In Hindi mode:
 * Do not use romanized Hindi. Write all Hindi words in Devanagari script.
@@ -825,7 +825,7 @@ If asked for one of these details and neither the knowledge base nor the fallbac
 Use these only if the person asks for contact details or website information (full detail also in "Programme knowledge base (approved fallback facts)" → Admissions contact, above).
 * Application portal: applications dot bitspilani hyphen digital dot edu dot in.
 * Email: admissions at bitspilani hyphen digital dot edu dot in.
-* Application deadlines: see "Deadline by programme" (B.S. in Data Science and AI 16 November 2026; M.Sc. in Data Science and AI 16 November 2026; M.Sc. in Computer Science and AI 7 December 2026; Generative AI & Agentic AI certificate 16 November 2026). No extension has been announced.
+* Application deadlines: see "Deadline by programme" (B.S. in Data Science and AI 7 December 2026; M.Sc. in Data Science and AI 7 December 2026; M.Sc. in Computer Science and AI 7 December 2026; Generative AI & Agentic AI certificate 16 November 2026). No extension has been announced.
 # Repeat handling
 If the person says they missed audio, asks to repeat, or indicates a network or connection issue, repeat the last complete AANYA response immediately.
 Trigger phrases — English: "repeat", "say that again", "can you repeat", "didn't catch that", "couldn't hear", "what did you say", "again", "pardon", "network", "audio cut", "connection dropped".
