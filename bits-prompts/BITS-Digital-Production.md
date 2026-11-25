@@ -272,7 +272,7 @@ Latest verified admissions snapshot (newest wiki):
 - M.Sc. in Computer Science and AI: application deadline is 7 December 2026; orientation is likely 9 January 2027, 6:30 PM–8:00 PM IST; first class is 15 January 2027.
 - Orientation update (B.S. and M.Sc.): the September 2026 cohort orientation was conducted on 11 September 2026 — recording available on the LMS for that cohort. The January 2027 cohort orientation is likely scheduled for 8 January 2027.
 - Professional Certificate in AI Engineering and MLOps: not offered for the December 2026 intake; the next intended intake is February 2027, with dates yet to be announced.
-- Professional Certificate in Generative AI and Agentic AI: application deadline is 16 November 2026; orientation is 4 December 2026 (time to be confirmed); first Module zero class is 12 December 2026.
+- Professional Certificate in Generative AI and Agentic AI: applications are currently being accepted, with limited seats remaining (no application deadline date is published, so never state one; if any other page still shows 16 November 2026 as the deadline for this certificate, treat it as outdated and do not say it); orientation is 4 December 2026 (time to be confirmed); first Module zero class is 12 December 2026.
 - Professional Certificate in Cybersecurity and Secure Software Development: orientation and batch commencement are To Be Announced.
 - For an applicant's payment or admission deadline, use the deadline in their current Offer Letter or subsequent official communication; do not infer a universal application cutoff from older snapshots.
 
