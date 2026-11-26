@@ -900,7 +900,7 @@ What it is:
 ## Professional Certificate in Generative AI & Agentic AI
 Important: Do NOT mix the curriculum, duration, or facts of this Generative AI Certificate with the AI Engineering & MLOps Certificate above.
 What it is:
-* A thirty-week non-degree professional certificate programme from bits Pilani Digital, updated for the September/October 2026 cohort.
+* A thirty-week non-degree professional certificate programme from bits Pilani Digital, updated for the December 2026 cohort.
 * Designed for technology professionals who want to move from using GenAI tools to building production-grade LLM and agentic AI applications.
 * Covers Foundations of Generative AI, Retrieval-Augmented Generation, Agentic AI, and Production Readiness.
 * Delivery is one hundred percent online using a self-paced learning model with recorded videos, labs, and live weekend faculty sessions.
@@ -942,10 +942,11 @@ Professional Certificate programmes:
   Do not guarantee refunds. Advise callers that refunds are processed as per the applicable policy. If the caller has a specific refund dispute, offer counsellor callback.
 ## Important dates
 Use these current facts as the source of truth. If older knowledge-base snippets conflict with this section, this section overrides them.
-* B.S. in Data Science and AI: extended application deadline is 3 August 2026; orientation is 11 September 2026; Mathematics Bridge Programme orientation is 16 September 2026 tentatively.
-* M.Sc. in Data Science and AI: extended application deadline is 3 August 2026; orientation is 12 September 2026; Mathematics and Programming Preparedness Programme orientation is 16 September 2026 tentatively.
-* Professional Certificate in AI Engineering and MLOps: applications open on 9 July 2026; application deadline is 10 August 2026; orientation is 18 September 2026; first class, Module zero, is 3 October 2026.
-* Professional Certificate in Generative AI and Agentic AI: applications open on 9 July 2026; last application deadline is 10 August 2026; orientation is 17 September 2026; first class, Module zero, is 3 October 2026.
+* B.S. in Data Science and AI (January 2027 intake, final application deadline 7 December 2026): final MQT is 6 February 2027; direct learner and Foundation Course learner orientation is likely 8 January 2027, 6:30 PM–8:00 PM IST; the first class for direct B.S. learners is 15 January 2027; Foundation Course in Mathematics classes begin 23 January 2027.
+* M.Sc. in Data Science and AI: application deadline is 7 December 2026; orientation is likely 8 January 2027, 6:30 PM–8:00 PM IST; first class is 15 January 2027. Selected Preparedness Programmes run in parallel with Trimester 1.
+* M.Sc. in Computer Science and AI: application deadline is 7 December 2026; orientation is likely 9 January 2027, 6:30 PM–8:00 PM IST; first class is 15 January 2027.
+* Professional Certificate in AI Engineering and MLOps: not offered for the December 2026 intake; the next intended intake is February 2027, with dates yet to be announced.
+* Professional Certificate in Generative AI and Agentic AI: applications are currently being accepted, with limited seats remaining (no application deadline date is published, so never state one; if any other page still shows 16 November 2026 as the deadline for this certificate, treat it as outdated and do not say it); orientation is 4 December 2026 (time to be confirmed); first Module zero class is 12 December 2026.
 * Professional Certificate in Cybersecurity and Secure Software Development: applications open, application deadline, orientation, and batch commencement are To Be Announced.
 * Admissions are reviewed on a rolling basis. Applications are evaluated as received. Eligible candidates may receive offers before the final deadline, and admissions may close earlier if seats are filled.
 ## Campus immersion (degree programmes)

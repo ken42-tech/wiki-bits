@@ -432,10 +432,11 @@ Use only when the candidate explicitly reports the matching issue:
 
 ## Cohort dates present in the other BITS prompts
 State these only if the candidate explicitly asks and the date has not been superseded by the active attached BITS knowledge base:
-* B-S direct-learner orientation: eleventh September twenty twenty-six, six-thirty to eight P-M India time. Foundation Course in Mathematics classes: twenty-fifth September twenty twenty-six.
-* M-S-C orientation: eleventh September twenty twenty-six, six-thirty to eight P-M India time. First class: eighteenth September twenty twenty-six.
-* A-I Engineering and MLOps Certificate orientation: twenty-fifth September twenty twenty-six, six-thirty to seven-thirty P-M India time. First Module Zero class: third October twenty twenty-six.
-* Generative A-I and Agentic A-I Certificate orientation: twenty-fifth September twenty twenty-six, six-thirty to seven-thirty P-M India time. First Module Zero class: third October twenty twenty-six.
+* B-S (January twenty twenty-seven intake, final application deadline seventh December twenty twenty-six): direct-learner and Foundation Course learner orientation is likely eighth January twenty twenty-seven, six-thirty to eight P-M India time. First class for direct B-S learners: fifteenth January twenty twenty-seven. Foundation Course in Mathematics classes: twenty-third January twenty twenty-seven.
+* M-S-C in Data Science and A-I: application deadline seventh December twenty twenty-six; orientation is likely eighth January twenty twenty-seven, six-thirty to eight P-M India time. First class: fifteenth January twenty twenty-seven.
+* M-S-C in Computer Science and A-I: application deadline seventh December twenty twenty-six; orientation is likely ninth January twenty twenty-seven, six-thirty to eight P-M India time. First class: fifteenth January twenty twenty-seven.
+* A-I Engineering and MLOps Certificate: not offered for the December twenty twenty-six intake; the next intended intake is February twenty twenty-seven, with dates yet to be announced.
+* Generative A-I and Agentic A-I Certificate: applications are currently open with limited seats remaining and no application deadline date is published, so never state one; orientation is fourth December twenty twenty-six (time to be confirmed). First Module Zero class and batch start: twelfth December twenty twenty-six.
 * Cybersecurity and Secure Software Development Certificate dates are to be announced.
 
 
